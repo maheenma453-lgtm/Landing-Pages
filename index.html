@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Crumbs - Artisan Bakery</title>
+    
+    <!-- Favicon - Bakery themed icon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23D2691E'/%3E%3Ccircle cx='32' cy='28' r='18' fill='%23F4A460'/%3E%3Cellipse cx='32' cy='25' rx='12' ry='8' fill='%23FFE4B5'/%3E%3Ccircle cx='25' cy='22' r='2' fill='%238B4513'/%3E%3Ccircle cx='32' cy='20' r='2' fill='%238B4513'/%3E%3Ccircle cx='39' cy='22' r='2' fill='%238B4513'/%3E%3Cpath d='M20 35 Q32 40 44 35' stroke='%23D2691E' stroke-width='2' fill='none'/%3E%3C/svg%3E">
+    <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23D2691E'/%3E%3Ccircle cx='32' cy='28' r='18' fill='%23F4A460'/%3E%3Cellipse cx='32' cy='25' rx='12' ry='8' fill='%23FFE4B5'/%3E%3Ccircle cx='25' cy='22' r='2' fill='%238B4513'/%3E%3Ccircle cx='32' cy='20' r='2' fill='%238B4513'/%3E%3Ccircle cx='39' cy='22' r='2' fill='%238B4513'/%3E%3Cpath d='M20 35 Q32 40 44 35' stroke='%23D2691E' stroke-width='2' fill='none'/%3E%3C/svg%3E">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body style="background: 
+    radial-gradient(circle at 15% 25%, rgba(255, 182, 193, 0.08) 0%, transparent 40%),
+    radial-gradient(circle at 85% 75%, rgba(255, 218, 185, 0.08) 0%, transparent 40%),
+    radial-gradient(circle at 45% 10%, rgba(245, 222, 179, 0.08) 0%, transparent 40%),
+    radial-gradient(circle at 25% 85%, rgba(255, 228, 181, 0.08) 0%, transparent 40%),
+    url('data:image/svg+xml,<svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 200 200&quot;><g opacity=&quot;0.03&quot;><circle cx=&quot;30&quot; cy=&quot;40&quot; r=&quot;12&quot; fill=&quot;%23D2691E&quot;/><rect x=&quot;140&quot; y=&quot;20&quot; width=&quot;20&quot; height=&quot;12&quot; rx=&quot;6&quot; fill=&quot;%23CD853F&quot;/><ellipse cx=&quot;170&quot; cy=&quot;60&quot; rx=&quot;15&quot; ry=&quot;10&quot; fill=&quot;%23F4A460&quot;/><circle cx=&quot;20&quot; cy=&quot;120&quot; r=&quot;8&quot; fill=&quot;%23DEB887&quot;/><rect x=&quot;80&quot; y=&quot;160&quot; width=&quot;25&quot; height=&quot;15&quot; rx=&quot;7&quot; fill=&quot;%23D2B48C&quot;/><ellipse cx=&quot;160&quot; cy=&quot;140&quot; rx=&quot;18&quot; ry=&quot;12&quot; fill=&quot;%23DDBEA9&quot;/><circle cx=&quot;50&quot; cy=&quot;170&quot; r=&quot;10&quot; fill=&quot;%23CB997E&quot;/></g></svg>');
+background-size: 300px 300px, 250px 250px, 200px 200px, 280px 280px, 180px 180px;">
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Sweet Crumbs</a>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#products" class="nav-link">Products</a></li>
+                <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+<section id="home" class="hero" style="background: url('pre.png') center/cover no-repeat; height: 100vh; display: flex; align-items: center; justify-content: center;">
+    <div class="hero-content">
+        <h1>Freshly Baked With Love</h1>
+        <p>Experience the finest artisan breads, pastries, and desserts crafted with premium ingredients and traditional techniques.</p>
+        <a href="#contact" class="cta-button">Order Now</a>
+    </div>
+</section>
+
+    <!-- About Section -->
+    <section id="about" class="about" style="background: 
+        linear-gradient(45deg, rgba(245, 245, 220, 0.3), rgba(255, 248, 220, 0.5)),
+        url('data:image/svg+xml,<svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 120 120&quot;><g opacity=&quot;0.1&quot;><circle cx=&quot;20&quot; cy=&quot;20&quot; r=&quot;8&quot; fill=&quot;%23D2691E&quot;/><rect x=&quot;80&quot; y=&quot;15&quot; width=&quot;20&quot; height=&quot;12&quot; rx=&quot;6&quot; fill=&quot;%23CD853F&quot;/><ellipse cx=&quot;50&quot; cy=&quot;80&quot; rx=&quot;18&quot; ry=&quot;12&quot; fill=&quot;%23F4A460&quot;/><circle cx=&quot;90&quot; cy=&quot;90&quot; r=&quot;10&quot; fill=&quot;%23DEB887&quot;/></g></svg>') center/150px;">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Our Sweet Story</h2>
+                    <p>Welcome to Sweet Crumbs, where tradition meets innovation in every bite. Since 2015, we've been committed to creating exceptional baked goods using only the finest ingredients and time-honored techniques.</p>
+                    <p>Our master bakers start each day before dawn, kneading dough, shaping croissants, and perfecting recipes that have been passed down through generations. Every product that leaves our ovens is a testament to our passion for quality and craftsmanship.</p>
+                    <p>From our signature sourdough bread to our delicate French macarons, each item is carefully crafted to bring joy to your table and warmth to your heart.</p>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Baker kneading dough">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Gallery -->
+    <section id="products" class="products" style="background: 
+        linear-gradient(to bottom, rgba(255, 248, 220, 0.4), rgba(245, 245, 220, 0.6)),
+        url('data:image/svg+xml,<svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 150 150&quot;><g opacity=&quot;0.08&quot;><circle cx=&quot;30&quot; cy=&quot;30&quot; r=&quot;12&quot; fill=&quot;%23D2691E&quot;/><rect x=&quot;100&quot; y=&quot;20&quot; width=&quot;25&quot; height=&quot;15&quot; rx=&quot;7&quot; fill=&quot;%23CD853F&quot;/><ellipse cx=&quot;40&quot; cy=&quot;100&quot; rx=&quot;20&quot; ry=&quot;15&quot; fill=&quot;%23F4A460&quot;/><circle cx=&quot;120&quot; cy=&quot;120&quot; r=&quot;15&quot; fill=&quot;%23DEB887&quot;/><rect x=&quot;20&quot; y=&quot;70&quot; width=&quot;30&quot; height=&quot;18&quot; rx=&quot;9&quot; fill=&quot;%23D2B48C&quot;/></g></svg>') center/200px;">
+        <div class="container">
+            <h2 class="section-title">Our Delicious Creations</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1586444248902-2f64eddc13df?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Artisan Breads" class="product-image">
+                    <div class="product-info">
+                        <h3>Artisan Breads</h3>
+                        <p>Handcrafted sourdough, whole grain, and specialty breads baked fresh daily using traditional methods.</p>
+                        <div class="product-price">Starting at $4.99</div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="pastery.png" alt="French Pastries" class="product-image">
+                    <div class="product-info">
+                        <h3>French Pastries</h3>
+                        <p>Buttery croissants, pain au chocolat, and delicate éclairs made with authentic French techniques.</p>
+                        <div class="product-price">Starting at $2.99</div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="choco.webp" alt="Custom Cakes" class="product-image">
+                    <div class="product-info">
+                        <h3>Custom Cakes</h3>
+                        <p>Beautiful celebration cakes designed for your special occasions, made with premium ingredients.</p>
+                        <div class="product-price">Starting at $24.99</div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="treat.jpg" alt="Cookies & Treats" class="product-image">
+                    <div class="product-info">
+                        <h3>Cookies & Treats</h3>
+                        <p>Gourmet cookies, brownies, and seasonal treats perfect for any sweet craving.</p>
+                        <div class="product-price">Starting at $1.99</div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Seasonal Specials" class="product-image">
+                    <div class="product-info">
+                        <h3>Seasonal Specials</h3>
+                        <p>Limited-time offerings featuring seasonal flavors and holiday-themed baked goods.</p>
+                        <div class="product-price">Prices Vary</div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Coffee & Beverages" class="product-image">
+                    <div class="product-info">
+                        <h3>Coffee & Beverages</h3>
+                        <p>Freshly brewed artisan coffee, teas, and specialty drinks to complement your bakery selections.</p>
+                        <div class="product-price">Starting at $2.49</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="testimonials" style="background: 
+        linear-gradient(135deg, rgba(255, 228, 181, 0.3), rgba(255, 218, 185, 0.4)),
+        url('data:image/svg+xml,<svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 100 100&quot;><g opacity=&quot;0.1&quot;><circle cx=&quot;25&quot; cy=&quot;25&quot; r=&quot;10&quot; fill=&quot;%23D2691E&quot;/><rect x=&quot;60&quot; y=&quot;15&quot; width=&quot;18&quot; height=&quot;12&quot; rx=&quot;6&quot; fill=&quot;%23CD853F&quot;/><ellipse cx=&quot;30&quot; cy=&quot;70&quot; rx=&quot;15&quot; ry=&quot;10&quot; fill=&quot;%23F4A460&quot;/><circle cx=&quot;80&quot; cy=&quot;80&quot; r=&quot;8&quot; fill=&quot;%23DEB887&quot;/></g></svg>') center/130px;">
+        <div class="container">
+            <h2 class="section-title">What Our Customers Say</h2>
+            <div class="testimonials-slider">
+                <div class="testimonial-card active">
+                    <div class="testimonial-content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"The croissants at Sweet Crumbs are absolutely divine! You can taste the quality and care in every bite. It's become our family's weekend tradition."</p>
+                        <div class="customer-info">
+                            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b47c?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Customer" class="customer-photo">
+                            <div class="customer-details">
+                                <h4>Sarah Johnson</h4>
+                                <span>Regular Customer</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"Sweet Crumbs created the most beautiful wedding cake for us. Not only did it look stunning, but it tasted incredible too. Highly recommended!"</p>
+                        <div class="customer-info">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Customer" class="customer-photo">
+                            <div class="customer-details">
+                                <h4>Michael Chen</h4>
+                                <span>Wedding Customer</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"As someone who's gluten-sensitive, finding delicious baked goods has always been a challenge. Sweet Crumbs' gluten-free options are a game-changer!"</p>
+                        <div class="customer-info">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Customer" class="customer-photo">
+                            <div class="customer-details">
+                                <h4>Emma Rodriguez</h4>
+                                <span>Health-Conscious Customer</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="slider-controls">
+                    <button class="slider-btn prev-btn">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <div class="slider-dots">
+                        <span class="dot active" data-slide="0"></span>
+                        <span class="dot" data-slide="1"></span>
+                        <span class="dot" data-slide="2"></span>
+                    </div>
+                    <button class="slider-btn next-btn">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact" style="background: 
+        linear-gradient(to right, rgba(245, 222, 179, 0.3), rgba(255, 228, 181, 0.4)),
+        url('data:image/svg+xml,<svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 180 180&quot;><g opacity=&quot;0.08&quot;><circle cx=&quot;40&quot; cy=&quot;40&quot; r=&quot;15&quot; fill=&quot;%23D2691E&quot;/><rect x=&quot;120&quot; y=&quot;30&quot; width=&quot;30&quot; height=&quot;18&quot; rx=&quot;9&quot; fill=&quot;%23CD853F&quot;/><ellipse cx=&quot;50&quot; cy=&quot;130&quot; rx=&quot;25&quot; ry=&quot;18&quot; fill=&quot;%23F4A460&quot;/><circle cx=&quot;150&quot; cy=&quot;150&quot; r=&quot;20&quot; fill=&quot;%23DEB887&quot;/><rect x=&quot;30&quot; y=&quot;80&quot; width=&quot;35&quot; height=&quot;20&quot; rx=&quot;10&quot; fill=&quot;%23D2B48C&quot;/></g></svg>') center/220px;">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Visit Our Bakery</h3>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Address</h4>
+                            <p>123 Baker Street<br>Sweet Valley, SV 12345</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>(555) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>hello@sweetcrumbs.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Hours</h4>
+                            <p>Mon-Sat: 6:00 AM - 8:00 PM<br>Sunday: 7:00 AM - 6:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <h3>Order or Inquire</h3>
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="phone" name="phone" placeholder="Your Phone Number">
+                    </div>
+                    <div class="form-group">
+                        <select id="inquiry-type" name="inquiry-type" required>
+                            <option value="">Select Inquiry Type</option>
+                            <option value="order">Place an Order</option>
+                            <option value="custom">Custom Cake</option>
+                            <option value="catering">Catering Services</option>
+                            <option value="general">General Question</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" style="background: 
+        linear-gradient(45deg, rgba(139, 69, 19, 0.9), rgba(101, 67, 33, 0.95)),
+        url('data:image/svg+xml,<svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 80 80&quot;><g opacity=&quot;0.1&quot;><circle cx=&quot;20&quot; cy=&quot;20&quot; r=&quot;6&quot; fill=&quot;%23FFE4B5&quot;/><rect x=&quot;50&quot; y=&quot;15&quot; width=&quot;15&quot; height=&quot;10&quot; rx=&quot;5&quot; fill=&quot;%23F5DEB3&quot;/><ellipse cx=&quot;25&quot; cy=&quot;55&quot; rx=&quot;12&quot; ry=&quot;8&quot; fill=&quot;%23FFEAA7&quot;/><circle cx=&quot;60&quot; cy=&quot;60&quot; r=&quot;7&quot; fill=&quot;%23FDCB6E&quot;/></g></svg>') center/100px;">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <h3>Sweet Crumbs</h3>
+                        <p>Freshly baked with love, served with passion.</p>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-yelp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Our Products</h4>
+                    <ul>
+                        <li><a href="#">Artisan Breads</a></li>
+                        <li><a href="#">French Pastries</a></li>
+                        <li><a href="#">Custom Cakes</a></li>
+                        <li><a href="#">Cookies & Treats</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe for weekly specials and new product updates.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your Email" required>
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Sweet Crumbs Bakery. All rights reserved. | Privacy Policy | Terms of Service</p>
+            </div>
+        </div>
+    </footer>                                                                                                                                                                   
+    <script src="script.js"></script>
+
+</body>
+</html>
